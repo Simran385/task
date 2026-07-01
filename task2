@@ -1,0 +1,9 @@
+Console.Write("Введите число: ");
+double a = double.Parse(Console.ReadLine());
+
+Console.Write("Введите процент: ");
+double p = double.Parse(Console.ReadLine());
+
+double result = a * p / 100;
+
+Console.WriteLine(result);
